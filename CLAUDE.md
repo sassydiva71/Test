@@ -7,8 +7,8 @@
 
 ## Voices
 - **Both Roman Sterling and Kova Bleu are British** and must always sound British, speaking and singing. Never let them sound American.
-- **Roman Sterling:** soulful, sensual, sexy voice with a London accent, speaking and singing. Warm and smooth, slightly deep but NOT a baritone and not overly deep. When singing: smooth, soulful mid-range R&B vocal (not baritone), British pronunciation, late-90s UK R&B feel.
-- **Kova Bleu:** British accent, speaking and singing.
+- **Roman Sterling:** born and raised in London. Soulful, sensual, sexy voice with a London accent, speaking and singing. Warm and smooth, slightly deep but NOT a baritone and not overly deep. When singing: smooth, soulful mid-range R&B vocal (not baritone), British pronunciation, late-90s UK R&B feel.
+- **Kova Bleu:** British accent, speaking and singing. Her surname is always spelled **B-L-E-U** ("Bleu", never "Blue"), pronounced "Blue" (KOH-vah BLOO). Born in London, raised in the US.
 - For singing: write lyrics with British words and pronunciation, tell the music model "strong London accent, British pronunciation, not Americanised", generate several versions for the user to pick, and use a lip-sync pass so mouths match the lyrics exactly.
 
 ## Characters
