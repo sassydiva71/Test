@@ -19,7 +19,7 @@
 
 - Lavender buzz cut
 - Heterochromia: one brown eye and one icy blue eye (brown on the left side of the image, blue on the right, when she faces the camera)
-- Thin, sharply arched, angular brows
+- Thin, sharply arched, angular brows, with a small scar (slit) above her brown eye
 - Freckles scattered across the cheeks, nose and forehead
 - Full, glossy brown-toned lips
 - Winged black eyeliner and full lashes
