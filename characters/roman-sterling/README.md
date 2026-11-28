@@ -46,9 +46,9 @@
 
 British accent (London, England). Smooth, deep, masculine voice. Confident, articulate and naturally charming, with a modern British accent.
 
-**Speaking voice:** very deep, soulful, sensual and sexy. Low, warm and unhurried, with a clear London accent. Never American-sounding.
+**Speaking voice:** soulful, sensual and sexy. Warm, smooth and unhurried, slightly deep but not overly deep, with a clear London accent. Never American-sounding.
 
-**Singing voice:** deep, soulful, sensual R&B baritone with a sexy, smooth tone, sung with a London British accent and British pronunciation (late-90s UK R&B feel). Not Americanised.
+**Singing voice:** smooth, soulful, sensual mid-range R&B vocal (not a baritone) with a sexy, warm tone, sung with a London British accent and British pronunciation (late-90s UK R&B feel). Not Americanised.
 
 ## Personality
 
