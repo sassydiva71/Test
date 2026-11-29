@@ -8,14 +8,15 @@
 
 | Attribute | Detail |
 |---|---|
-| From | England 🇬🇧 |
+| From | Born and raised in London, England 🇬🇧 |
 | Accent | British (London accent) |
-| Height | 6'5" (77 in) |
+| Height | Exactly 6'5" (77 in) |
 | Weight | 225 lbs |
 | Build | Athletic, tall |
-| Hair | Red, tight curls on top; skin fade on the sides and back |
+| Hair | Short, tight copper-red curls on top with a skin fade on the sides and back |
 | Eyes | Piercing blue |
 | Complexion | Light brown with freckles |
+| Tattoos | None anywhere on his body |
 
 ## Distinguishing features (keep in every image)
 
@@ -26,6 +27,7 @@
 - Diamond stud earrings (both ears)
 - Freckles across the cheeks and nose
 - Full, soft pink-toned lips
+- Tattoo-free skin everywhere, including both forearms
 
 ## Signature look (reference outfit)
 
@@ -34,7 +36,6 @@
 - Tailored black trousers with a black belt
 - Polished black leather lace-up dress shoes
 - Wristwatch / bracelet on the wrist
-- Tattoos on the forearms
 
 ## Sheet views included
 
@@ -44,11 +45,11 @@
 
 ## Voice & accent
 
-British accent (London, England). Smooth, deep, masculine voice. Confident, articulate and naturally charming, with a modern British accent.
+Roman speaks and sings with a London British accent. His delivery is confident, articulate and naturally charming.
 
-**Speaking voice:** soulful, sensual and sexy. Warm, smooth and unhurried, slightly deep but not overly deep, with a clear London accent. Never American-sounding.
+**Speaking voice:** Smooth, soulful, sensual and masculine. Warm and unhurried, with a slightly deep speaking pitch and clear London pronunciation.
 
-**Singing voice:** smooth, soulful, sensual mid-range R&B vocal (not a baritone) with a sexy, warm tone, sung with a London British accent and British pronunciation (late-90s UK R&B feel). Not Americanised.
+**Singing voice:** Smooth, soulful, sensual mid-range R&B with a warm, sexy tone and a late-90s UK R&B feel. Use London pronunciation and British phrasing. Avoid a baritone or Americanised delivery.
 
 ## Personality
 
@@ -60,4 +61,6 @@ Fashion & modelling · Travel · Fitness · Cars · Food · Music (80s/90s hip-h
 
 ## Image generation rules
 
-Keep Roman's face, hair, beard, freckles, eye color, dimples, earrings and build exactly as on this sheet. Change only the requested pose, outfit, background, lighting, camera angle or environment. Photorealistic facial detail, 4K.
+Use the character sheet to preserve Roman's face, copper-red curls, full red beard, freckles, blue eyes, dimples, diamond studs and athletic build. Keep him exactly 6'5" and visibly taller than Kova when they stand together on level ground. Change only the requested details, such as pose, outfit, background, lighting, camera angle or environment. Render photorealistic facial detail in 4K for still images.
+
+Roman has absolutely no tattoos anywhere on his body. This permanent identity rule overrides any tattoo visible on a character sheet, crop, outfit reference or motion reference. Keep every area of visible skin tattoo-free, including both forearms when his sleeves are rolled up.
