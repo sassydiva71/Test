@@ -2,6 +2,8 @@
 
 ![Roman Sterling character sheet](character-sheet.jpg)
 
+**Latest sheet (v2):** ![updated sheet](character-sheet-v2.png)
+
 > "England born. Worldwide presence."
 
 ## Profile

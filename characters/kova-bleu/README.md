@@ -2,6 +2,8 @@
 
 ![Kova Bleu character sheet](character-sheet.jpg)
 
+**Latest sheet (v2):** ![updated sheet](character-sheet-v2.png)
+
 **Virtual fashion model** · Instagram: [@iamkovableu](https://instagram.com/iamkovableu)
 
 ## Profile
