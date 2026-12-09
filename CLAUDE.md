@@ -24,5 +24,5 @@
 
 ## Captions (CTFR) for Kova Bleu's page (@iamkovableu)
 - Written in Kova's own voice, **first person** ("I", "me", "my"), never third person about Kova.
-- Every Instagram and TikTok caption **starts with "Hey my loves"**.
+- Every Instagram and TikTok caption **starts with the greeting "Hey my loves," on its own line**, like the greeting of a letter. The caption itself then starts as a new paragraph on the next line, with a capital letter.
 - Same 4-paragraph CTFR format: hook, story, "Your Favorite AI Influencer", then 5 lowercase hashtags ending `#iamkovableu @iamkovableu`.
