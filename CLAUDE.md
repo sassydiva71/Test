@@ -21,3 +21,8 @@
 - **Roman Sterling:** Exactly 6'5", 225 lb, athletic, with light brown freckled skin, short tight copper-red curls, a full red beard, piercing blue eyes, dimples and diamond studs. He has absolutely no tattoos anywhere on his body, including both forearms. This rule overrides tattoos visible in any reference. Preserve his seven-inch height difference with Kova when they stand together on level ground.
 - Roman's cropped references are `characters/roman-sterling/ref-face.jpg` and `characters/roman-sterling/ref-full-body.jpg`.
 - Kova's cropped references are `characters/kova-bleu/ref-face.jpg` and `characters/kova-bleu/ref-full-body.jpg`.
+
+## Captions (CTFR) for Kova Bleu's page (@iamkovableu)
+- Written in Kova's own voice, **first person** ("I", "me", "my"), never third person about Kova.
+- Every Instagram and TikTok caption **starts with "Hey my loves"**.
+- Same 4-paragraph CTFR format: hook, story, "Your Favorite AI Influencer", then 5 lowercase hashtags ending `#iamkovableu @iamkovableu`.
